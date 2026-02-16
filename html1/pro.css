@@ -1,0 +1,509 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+.nav_bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: linear-gradient(90deg, #FF4D8D, #C4003A);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+.logo img {
+    height: 50px;
+}
+
+
+.unorder {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navitem {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: all 0.35s ease;
+}
+
+
+.navitem:hover {
+    background: #FFFFFF;
+    color: #8B0030;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-3px);
+}
+
+
+.navitem:active {
+    transform: scale(0.95);
+}
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* dark overlay */
+    top: 0;
+    left: 0;
+}
+
+.about-me {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #FF6B9A, #C2185B);
+    color: white;
+}
+
+/* Heading style */
+.kan h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Underline effect */
+.kan h2::after {
+    content: "";
+    width: 60%;
+    height: 4px;
+    background: #610d3b;
+    position: absolute;
+    left: 20%;
+    bottom: -8px;
+    border-radius: 10px;
+}
+
+/* Paragraph box */
+.kannika {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Paragraph text */
+.kannika p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+.git a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #FF4D8D, #C2185B);
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Hover Effect */
+.git a:hover {
+    background: linear-gradient(45deg, #C2185B, #FF85A1);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Click / Active Effect */
+.git a:active {
+    transform: scale(0.95);
+}
+/* Section Container */
+.skill {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #FF7EB6, #E53950);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    border-radius: 20px;
+}
+
+/* Section Heading */
+.skltopic h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Heading underline */
+.skltopic h2::after {
+    content: "";
+    width: 50%;
+    height: 5px;
+    background: #FFC1D9;
+    position: absolute;
+    left: 25%;
+    bottom: -10px;
+    border-radius: 10px;
+}
+
+/* Skill Boxes */
+.type1, .type2 {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    transition: all 0.35s ease;
+}
+
+/* Skill Subheadings */
+.type1 h3, .type2 h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: #FFD6E0;
+}
+
+/* Skill List */
+.type1 ul, .type2 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.type1 li, .type2 li {
+    font-size: 18px;
+    margin: 10px 0;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Custom Bullet with soft pink */
+.type1 li::before, .type2 li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #FFC1D9;
+    font-weight: bold;
+}
+
+/* Hover effect on skill box */
+.type1:hover, .type2:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+/* Container styling */
+.prtopic {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+    background: #ffe6f0; /* light pink background */
+    font-family: Arial, sans-serif;
+}
+
+/* Individual project cards */
+.blood, .\32 D {  /* .2D starts with a number, escape it with \32 */
+    background: linear-gradient(135deg, #ff4d6d, #ffb3c6); /* red to pink gradient */
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blood:hover, .\32 D:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+/* Image styling */
+.imgadjust img, .photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #ff1a3c; /* deep red border */
+    transition: transform 0.3s;
+}
+
+.imgadjust img:hover, .photo img:hover {
+    transform: scale(1.05);
+}
+
+/* Headings */
+.prheading h4, .gametopic h4 {
+    color: #800020; /* dark red text */
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* Technical skills section */
+.bank, .game {
+    background: rgba(255, 182, 193, 0.3); /* light pink transparent */
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.bank h5, .game h5 {
+    color: #c71585; /* medium pink */
+    margin-bottom: 10px;
+}
+
+.bank ul, .game ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.bank li, .game li {
+    padding: 5px 0;
+    color: #4d001f; /* dark maroon */
+}
+
+/* Button styling */
+button {
+    display: block;
+    margin: 15px auto 0;
+    padding: 10px 20px;
+    background: #ff1a3c; /* red button */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #ff85a2; /* pink on hover */
+    transform: scale(1.05);
+}
+/* Contact Section Container */
+.phonetel {
+    background: linear-gradient(135deg, #ffb3c6, #ff4d6d); /* pink to red gradient */
+    padding: 40px 20px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    color: #330014; /* dark maroon for text */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.phonetel:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+/* Contact Heading */
+.phonetel h2#con {
+    color: #800020; /* dark red */
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+/* Contact details list */
+.contactdetail ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.1em;
+}
+
+.contactdetail li {
+    margin: 15px 0;
+    color: #4d001f; /* deep maroon */
+}
+
+/* Links styling */
+.contactdetail a {
+    color: #ff1a3c; /* bright red links */
+    text-decoration: none;
+    
+}
+/* Social Visit Section Container */
+.mevisit {
+    background: linear-gradient(135deg, #ffb3c6, #ff4d6d); /* pink to red gradient */
+    padding: 25px 20px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+    color: #330014; /* dark maroon text */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mevisit:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+.mevisit h5 {
+    font-size: 1.5em;
+    color: #800020; /* dark red heading */
+    margin-bottom: 20px;
+}
+
+/* Social icons container */
+.logoimg {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Social icons styling */
+.logoimg a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* circular icons */
+    border: 2px solid #ff1a3c; /* red border */
+    padding: 5px;
+    transition: transform 0.3s, border-color 0.3s, background 0.3s;
+}
+
+.logoimg a img:hover {
+    transform: scale(1.2); /* enlarge on hover */
+    border-color: #ffe6f0; /* pink border hover */
+    background: rgba(255, 182, 193, 0.3); /* soft pink glow */
+}
+
+
+/* Back to Top Container */
+.backtop {
+    text-align: center;
+    margin: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Back to Top text */
+.backtop h5 {
+    color: #800020; /* dark red text */
+    font-size: 1.2em;
+}
+
+/* Link and icon styling */
+.backtop a {
+    display: inline-block;
+    margin-left: 10px;
+    transition: transform 0.3s;
+}
+
+.backtop a img {
+    vertical-align: middle;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    transition: transform 0.3s, filter 0.3s;
+}
+
+/* Hover effect for arrow */
+.backtop a:hover img {
+    transform: translateY(-5px) scale(1.2);
+    filter: drop-shadow(0 4px 8px rgba(255,77,109,0.6)); /* pink-red glow */
+}
+
+/* Hero section container */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Background video styling */
+.hero .bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.6); /* darken video for better text visibility */
+}
+
+/* Overlay text */
+.hero div {
+    z-index: 1;
+}
+
+/* Main heading */
+.hero h1 {
+    font-size: 3.5em;
+    margin: 0;
+    background: linear-gradient(90deg, #ffb3c6, #ff4d6d); /* pink to red gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Subheading */
+.hero h3 {
+    font-size: 2em;
+    margin: 10px 0;
+    color: #ffe6f0; /* light pink */
+}
+
+/* Paragraph text */
+.hero p {
+    font-size: 1.5em;
+    margin: 15px 0 0;
+    color: #ffb3c6; /* soft pink */
+}
+
+/* Responsive text for smaller screens */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    .hero h3 {
+        font-size: 1.5em;
+    }
+    .hero p {
+        font-size: 1.2em;
+    }
+}
+
+
+
